@@ -1,4 +1,0 @@
-step 1: Identify the books
-step 2: Sort first by genre, then alphabetically
-step 3: If 
-step 4: If books have same genre, name, but not author, then alphabetically sort by author's name
