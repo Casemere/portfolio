@@ -1,0 +1,6 @@
+Vocabulary:
+/n is "next line"
+!= is "not equal to"
+self is the object itself. Ex. my = (self + 1) is my = (my + 1)
+
+Niche Interactions:

@@ -1,0 +1,9 @@
+#step 1: Identify the books
+#step 2: Remove all books and place them on the floor/flat surface
+#step 3: Read the title of each book
+#step 4: Sort first by genre, then alphabetically
+#step 5: If books have same genre, name, but not author, then alphabetically sort by author's name
+
+#Assumptions
+# -All books have readable titles
+# -Books are sorted from left to right and numbers/symbols go before letters
